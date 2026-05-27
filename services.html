@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Услуги</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- Google Tracking Code - Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EPK7E07N70"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-EPK7E07N70');
+</script>
+
+<!-- SEO-метатеги -->
+<meta name="description" content="Цены и описание услуг фотостудии StudioKiss. Персональные и свадебные фотосессии, fashion-съемки для брендов в Санкт-Петербурге.">
+<meta name="keywords" content="цены на фотосессию, свадебный фотограф спб, модельные тесты, fashion съемка цена">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="http://studiokiss.ru/services.html">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="http://studiokiss.ru/services.html">
+<meta property="og:title" content="Наши услуги и цены — Фотостудия StudioKiss">
+<meta property="og:description" content="Широкий спектр профессиональных фотоуслуг: от персональных портретов до коммерческих проектов.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=1400&auto=format&fit=crop">
+</head>
+<body>
+
+<header>
+<div class="logo">Studio<span>Kiss</span></div>
+
+<nav>
+<a href="index.html">Главная</a>
+<a href="about.html">О нас</a>
+<a href="gallery.html">Галерея</a>
+<a href="order.html">Заказать</a>
+<a href="services.html">Услуги</a>
+<a href="studios.html">Студии</a>
+<a href="contacts.html">Контакты</a>
+</nav>
+
+<div class="contacts-top">
+<div>+7 (812) 123-45-67</div>
+<div>hello@studiokiss.ru</div>
+</div>
+</header>
+
+<div class="container">
+<h1 class="section-title">Наши услуги</h1>
+
+<div class="filter-buttons">
+<button onclick="filterCards('all')">Все</button>
+<button onclick="filterCards('photo')">Фотосессии</button>
+<button onclick="filterCards('wedding')">Свадьбы</button>
+</div>
+
+<div class="cards">
+
+<div class="card photo">
+<img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?q=80&w=1400&auto=format&fit=crop">
+<div class="card-content">
+<h3>Персональная фотосессия</h3>
+<p>Студийная или уличная съемка с индивидуальным подходом.</p>
+<div class="price">5 000 ₽</div>
+</div>
+</div>
+
+<div class="card wedding">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1400&auto=format&fit=crop">
+<div class="card-content">
+<h3>Свадебная съемка</h3>
+<p>Репортажная и постановочная свадебная фотография.</p>
+<div class="price">15 000 ₽</div>
+</div>
+</div>
+
+<div class="card photo">
+<img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=1400&auto=format&fit=crop">
+<div class="card-content">
+<h3>Fashion-съемка</h3>
+<p>Профессиональная работа с моделями и брендами.</p>
+<div class="price">9 000 ₽</div>
+</div>
+</div>
+
+</div>
+
+<div class="pagination" style="margin-top:40px;">
+<button>1</button>
+<button>2</button>
+</div>
+
+</div>
+
+<script>
+function filterCards(category){
+let cards=document.querySelectorAll('.card');
+cards.forEach(card=>{
+if(category==='all'||card.classList.contains(category)){
+card.style.display='block';
+} else {
+card.style.display='none';
+}
+});
+}
+</script>
+
+<footer>
+<div class="footer-grid">
+
+<div>
+<h2 style="margin-bottom:20px;">StudioKiss</h2>
+<p style="margin-bottom:20px;">Превращаем мечты в события</p>
+</div>
+
+<div>
+<h3 style="margin-bottom:15px;">Меню</h3>
+<a href="index.html">Главная</a>
+<a href="about.html">О нас</a>
+<a href="services.html">Услуги</a>
+<a href="contacts.html">Контакты</a>
+</div>
+
+<div>
+<h3 style="margin-bottom:15px;">Реквизиты</h3>
+<p>ИП Максимов К.С.</p>
+<p>ИНН 781234567890</p>
+<p>ОГРНИП 3247801234567</p>
+<p>г. Санкт-Петербург, Кржижановского 17 к1</p>
+</div>
+
+<div>
+<h3 style="margin-bottom:15px;">Контакты</h3>
+<p>+7 (812) 123-45-67</p>
+<p>hello@studiokiss.ru</p>
+</div>
+
+</div>
+
+<p style="margin-top:50px;border-top:1px solid #444;padding-top:20px;">
+© 2026 StudioKiss. Все права защищены.
+</p>
+</footer>
+
+</body>
+</html>
